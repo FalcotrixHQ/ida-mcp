@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+# IDA databases and working files
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.$$$
+.DS_Store
